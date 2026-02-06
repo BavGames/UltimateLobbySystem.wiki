@@ -2,7 +2,7 @@ Welcome to the Ultimate Lobby System wiki!
 
 <img width="900" height="95" alt="image" src="https://github.com/user-attachments/assets/b08a8783-73af-4dce-9567-d3b1ed073325" />
 
-## What Is Possessable System?
+## What Is Ultimate Lobby System?
 
 **Possessable System** is a high-performance system designed for Unreal Engine and is fully compatible with Blueprints. It delivers AAA-quality control mechanics for both single-player and **multiplayer** games while maintaining exceptionally high performance.
 
