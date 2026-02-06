@@ -1,6 +1,6 @@
 Welcome to the **Ultimate Lobby System** wiki!
 
-<img width="912" height="95" alt="image" src="https://github.com/user-attachments/assets/3150ea0a-3de9-4de1-917d-4841ebf27fba" />
+<img width="765" height="83" alt="Ekran görüntüsü 2026-02-06 102610" src="https://github.com/user-attachments/assets/d8f262f0-8798-4d5d-849f-799575c73d0c" />
 
 ## What Is Ultimate Lobby System?
 
