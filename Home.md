@@ -1,6 +1,6 @@
 Welcome to the Ultimate Lobby System wiki!
 
-<img width="912" height="95" alt="image" src="https://github.com/user-attachments/assets/3150ea0a-3de9-4de1-917d-4841ebf27fba" />
+<img width="900" height="95" alt="image" src="https://github.com/user-attachments/assets/b08a8783-73af-4dce-9567-d3b1ed073325" />
 
 ## What Is Possessable System?
 
