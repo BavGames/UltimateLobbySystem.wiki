@@ -1,6 +1,10 @@
 ## Lobby Pot ‐ Settings
 
-Lobby Pot tamamen modüler bir sistem üzerine hazırlanmıştır herhangi bir animasyon blueprint vs gibi ekstra ayarlar yapmanıza gerek yok sadece yapmanız gereken `BP_LobbyPoint` açıp Class Defaults bölümünden **Idle Animasyon** seçmek
+Lobi pot için bir animasyon blueprint hazırlamamız gerekiyor bu animasyon blueprint sadece lobi pota özel olmalı
+Karakterinizin skeletal meshine sağ tıklayıp create bölümünden Animasyon blueprint oluşturalım
+
+<img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/ac51d6ee-16e6-4759-a5f1-30af60b661cf" />
+
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/056f4e1c-7b67-42af-bc8c-cca90534bd85" />
 
