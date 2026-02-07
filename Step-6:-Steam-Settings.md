@@ -32,5 +32,10 @@ Open your project and navigate to **Edit > Plugins** to confirm the plugins are 
 
 <img width="620" height="225" alt="image" src="https://github.com/user-attachments/assets/bfefe3fa-dfd2-47c0-9eda-538e6db31241" />
 
+``****BPI_LobbySystem****`` | Modify the function library values to match the steam's
+
+<img width="885" height="304" alt="Ekran görüntüsü 2026-02-01 055931" src="https://github.com/user-attachments/assets/94c37b9c-15de-479a-998d-9994994d916a" />
+
+
 ## NOTE:
 Steam must be running on your computer for the integration to work. The App ID 480 is Valve's test application - replace it with your own App ID for production.
