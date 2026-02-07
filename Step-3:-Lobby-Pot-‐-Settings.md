@@ -9,6 +9,10 @@ Oluşturduğumuz bu animasyon blueprinti açıp default slot ve Idle animasyonu 
 
 <img width="700" height="372" alt="image" src="https://github.com/user-attachments/assets/21258f13-36ad-4ed5-8f75-2e9c89267cad" />
 
+`BP_LobbyPoint` actörü açın CharacterMesh'i seçin ve bu oluşturduğumuz animasyon blueprinti ekleyelim
+
+<img width="700" height="370" alt="image" src="https://github.com/user-attachments/assets/8b60be58-8625-47ff-adbb-9f4722075219" />
+
 
 ## Lobby Pot ‐ Customization
 
