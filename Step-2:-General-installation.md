@@ -58,7 +58,7 @@ You can add as many as you want—there is no limit.
 Now select one `BP_LobbyPoint` actor and enable **Is Primary Slot** from the Details panel.
 This slot will be used for the player who creates/hosts the lobby.
 
-<img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/fa7bf42c-3a3f-4c2b-86a-188c2c0864fd" />
+<img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/fa7bf42c-3a3f-4c2b-86a6-188c2c0864fd" />
 
 Open `BP_LobbyController` and set the **Class Defaults → Current Lobby Level Name** to your Main Menu map name.
 
