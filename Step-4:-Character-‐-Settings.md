@@ -2,8 +2,30 @@
 
 Şimdi oyun haritasında karakterinizin ayarlarını save dosyasından yükleme işleminin nasıl yapıldığını anlatacaz 
 
-`LoadCustomization` adında bir fonksiyon
+Aşağıdaki blueprint kodlarını sırayla indirip içindeki kodları karakterinizin blueprint klasına yapıştırın
 
-<img width="913" height="412" alt="image" src="https://github.com/user-attachments/assets/1d2c73cd-d49f-4f06-ae69-5f1e94d56cc8" />
+[ResetMaterials.txt](https://github.com/user-attachments/files/25153762/ResetMaterials.txt)
 
-[Yeni Metin Belgesi (11) - Kopya - Kopya.txt](https://github.com/user-attachments/files/25153613/Yeni.Metin.Belgesi.11.-.Kopya.-.Kopya.txt)
+[ApplyCustomization.txt](https://github.com/user-attachments/files/25153764/ApplyCustomization.txt)
+
+Server Load kodlarını Event Graph paneline begin playın eventinin altına yapıştırın
+
+[Server_Load.txt](https://github.com/user-attachments/files/25153780/Server_Load.txt)
+
+**Customization Data** değişkenine sağ tıklayıp `Create Variable` diyin
+
+<img width="735" height="409" alt="image" src="https://github.com/user-attachments/assets/688b4d4d-b206-4388-89fb-fd02c6c4e95b" />
+
+Şimdi LoadCustomization fonksiyonunu yükleyin
+
+[LoadCustomization.txt](https://github.com/user-attachments/files/25153798/LoadCustomization.txt)
+
+
+LoadCustomization fonksionunu ekledikten sonra **Customization Data** değişkenini RepNotify olarak değiştirin
+
+<img width="735" height="500" alt="image" src="https://github.com/user-attachments/assets/ed53fe32-1eb6-45cf-af55-d894a0fc8cd8" />
+
+**Customization Data** değişkenini RepNotify olarak ayarladığında `OnRep_Customization Data` diye bir fonksiyon eklenecektir bu fonksiyonu açıp **ApplyCustomization** fonksiyonunu buraya bağlayalım
+
+<img width="804" height="275" alt="image" src="https://github.com/user-attachments/assets/f1ad0bcd-c893-42d5-b6b1-61587126303f" />
+
