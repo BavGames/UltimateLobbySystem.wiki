@@ -1,55 +1,78 @@
 ## Installation – About
 
-Şimdi kurulumun hakkında uzun uzun bilgi vermek isterdim lakin [UltimateLobbySystem](https://github.com/BavGames/UltimateLobbySystem)'de herşey hazır sadece seçmeniz gerekiyor geri kalan işlemler sizin tasarım yolunuza bağlı sistem moduler ve görsel işlemler tamamen blueprinte açık olduğu için istediğiniz şekilde her türlü lobi tasarımını kurabilirsiniz ama biz örnek projedeki kurulumu anlatalım
+I would like to provide a detailed installation guide, but the truth is: everything is already prepared inside the [UltimateLobbySystem](https://github.com/BavGames/UltimateLobbySystem).
+In most cases, you only need to select and configure the required assets.
 
-## Installation – Main menu (Kullanmak istiyorsanız)
+The remaining setup depends entirely on your own UI and design workflow. Since the system is **modular** and all visual logic is fully exposed through **Blueprints**, you can build any type of lobby design you want.
 
-Eğer main menü diye bir haritanız varsa açın yoksa bir tane oluşturun Mainmenu haritasını açıp **World Settings** Bölümünden `BP_MainmenuGameMode`'yi seçin
+However, in this documentation, we will explain the setup used in the example project.
+
+---
+
+## Installation – Main Menu (Optional)
+
+If you already have a Main Menu map, open it. Otherwise, create a new one.
+
+Open the `Mainmenu` map and, from the **World Settings** panel, select `BP_MainmenuGameMode`.
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/5b086fe4-63ab-4832-8134-2e5349b48dd9" />
 
-BP_MainmenuGameMode ayarları değişmişse eğer aşağıdaki resimdeki gibi olduğundan emin olun
+If the `BP_MainmenuGameMode` settings were changed, make sure they match the configuration shown in the image below:
 
 <img width="700" height="299" alt="image" src="https://github.com/user-attachments/assets/4609f685-25cb-44c9-90e7-492848636047" />
 
-Main menu haritasına BP_CustomizedPot actörünü sürükleyin
+Drag and drop the `BP_CustomizedPot` actor into your Main Menu map.
 
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/bdc91c05-cd23-4aa7-b30a-fd2b8946e690" />
 
-Bağlanmak için haritanıza BP_LobbyCamerActor sürükleyin bu kadar oyun başlar başlamaz bu kameraya otomatik bağlanacaksınız
+To automatically connect the player to a camera, drag `BP_LobbyCamerActor` into your map.
+Once the game starts, the player will automatically switch to this camera.
 
 <img width="700" height="480" alt="image" src="https://github.com/user-attachments/assets/e13dffe9-a38e-4a82-9b6c-a83e1a2279ab" />
 
-Proje settings Maps & Modes bölümünden oyun ve editör açılışı için Manimenuyü ekleyin
+In **Project Settings → Maps & Modes**, set your Main Menu map as the default startup map for both the editor and the packaged game.
 
 <img width="700" height="345" alt="image" src="https://github.com/user-attachments/assets/27f4e7d3-daf8-4484-a3b3-7f6f5c5810b9" />
 
-## Installation – LobbyMap
+---
 
-Eğer Lobby Map diye bir haritanız varsa açın yoksa bir tane oluşturun sonra `BP_MainPlayerController` blueprint klasını açın 
+## Installation – Lobby Map
 
-**Class Defaults -> Current Lobby Level Name** : Buraya lobi haritanızın ismini verin
+If you already have a Lobby Map, open it. Otherwise, create a new one.
+
+Then open the `BP_MainPlayerController` Blueprint class.
+
+Under **Class Defaults → Current Lobby Level Name**, enter the name of your Lobby map.
 
 <img width="700" height="325" alt="image" src="https://github.com/user-attachments/assets/681549c6-6dda-4ea1-a678-ac1d687ebeff" />
 
-Şimdi lobi haritasınızı açın World Settings `BP_LobbyGameMode` seçin
+Now open your Lobby map and select `BP_LobbyGameMode` in the **World Settings** panel.
 
 <img width="700" height="324" alt="image" src="https://github.com/user-attachments/assets/5f6ded06-1c77-43f3-96af-e5023296f07b" />
 
-Lobi haritanıza `BP_LobbyPoint` actörlerini ekleyin istediğiniz kadar ekleyebilirsiniz burda limit yok
+Add `BP_LobbyPoint` actors into your Lobby map.
+You can add as many as you want—there is no limit.
 
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/97a744a3-77fe-4948-b4b1-8b1c9752e3fd" />
 
-Şİmdi bir tane `BP_LobbyPoint` actörünü seçip detaylar panelinden **Is Primary Slot** seçeneğini işaretleyin bu lobiyi kuran kişinin bağlanacağı pot olacaktır
+Now select one `BP_LobbyPoint` actor and enable **Is Primary Slot** from the Details panel.
+This slot will be used for the player who creates/hosts the lobby.
 
-<img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/fa7bf42c-3a3f-4c2b-86a6-188c2c0864fd" />
+<img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/fa7bf42c-3a3f-4c2b-86a-188c2c0864fd" />
 
-`BP_LobbyController`'i açın ve Class Defaults -> Current Lobby Level Name bölümüne Mainmenu haritasının ismini verin
+Open `BP_LobbyController` and set the **Class Defaults → Current Lobby Level Name** to your Main Menu map name.
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/591c95c0-ce9d-4f79-a012-af67d4abaf73" />
 
-## Oyun haritasını tanıtma
+---
 
-`WBP_LobbyHud` Widgetini açıp `Start Host Game` fonksiyonunu bulalım ve oyununuzun harita ismi neyse harita ismini oraya yazalım isterseniz bunu oyun içinden lobiyi kuran kişi tarafından seçilebilir harita olarakta ayarlayabilirsiniz
+## Registering Your Game Map
+
+Open the `WBP_LobbyHud` widget and locate the `Start Host Game` function.
+Then, enter your game map name in the specified field.
+
+Optionally, you can also make this selectable by the lobby host from inside the game UI.
 
 <img width="501" height="247" alt="image" src="https://github.com/user-attachments/assets/36a9add1-d9c0-4863-a36b-d858f58bd3af" />
+
+---
