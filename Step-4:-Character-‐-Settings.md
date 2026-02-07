@@ -1,4 +1,4 @@
-### Character ‐ Settings
+Character ‐ Settings
 
 Şimdi oyun haritasında karakterinizin ayarlarını save dosyasından yükleme işleminin nasıl yapıldığını anlatacaz 
 
