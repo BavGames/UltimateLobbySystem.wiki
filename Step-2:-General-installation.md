@@ -40,8 +40,11 @@ Lobi haritanıza `BP_LobbyPoint` actörlerini ekleyin istediğiniz kadar ekleyeb
 
 <img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/97a744a3-77fe-4948-b4b1-8b1c9752e3fd" />
 
-Şİmdi bir tane `BP_LobbyPoint` actörünü seçip detaylar panelinden Is Primary Slot seçeneğini işaretleyin bu lobiyi kuran kişinin bağlanacağı pot olacaktır
+Şİmdi bir tane `BP_LobbyPoint` actörünü seçip detaylar panelinden **Is Primary Slot** seçeneğini işaretleyin bu lobiyi kuran kişinin bağlanacağı pot olacaktır
 
 <img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/fa7bf42c-3a3f-4c2b-86a6-188c2c0864fd" />
 
+`BP_LobbyController`'i açın ve Class Defaults -> Current Lobby Level Name bölümüne Mainmenu haritasının ismini verin
+
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/591c95c0-ce9d-4f79-a012-af67d4abaf73" />
 
