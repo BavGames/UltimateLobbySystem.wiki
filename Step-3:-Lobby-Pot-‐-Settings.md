@@ -15,6 +15,7 @@ Oluşturduğumuz bu animasyon blueprinti açıp default slot ve Idle animasyonu 
 
 
 ## Lobby Pot ‐ Customization
+---
 
 Customization ayarları için ilk önce default ayarları yapalım `STR_Customized` isimli structureyi açalım
 
