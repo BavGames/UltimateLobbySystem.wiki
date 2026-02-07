@@ -5,8 +5,10 @@ Karakterinizin skeletal meshine sağ tıklayıp create bölümünden Animasyon b
 
 <img width="700" height="600" alt="image" src="https://github.com/user-attachments/assets/ac51d6ee-16e6-4759-a5f1-30af60b661cf" />
 
+Oluşturduğumuz bu animasyon blueprinti açıp default slot ve Idle animasyonu bağlayalım
 
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/056f4e1c-7b67-42af-bc8c-cca90534bd85" />
+<img width="700" height="372" alt="image" src="https://github.com/user-attachments/assets/21258f13-36ad-4ed5-8f75-2e9c89267cad" />
+
 
 ## Lobby Pot ‐ Customization
 
