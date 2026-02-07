@@ -48,3 +48,8 @@ Lobi haritanıza `BP_LobbyPoint` actörlerini ekleyin istediğiniz kadar ekleyeb
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/591c95c0-ce9d-4f79-a012-af67d4abaf73" />
 
+## Oyun haritasını tanıtma
+
+`WBP_LobbyHud` Widgetini açıp `Start Host Game` fonksiyonunu bulalım ve oyununuzun harita ismi neyse harita ismini oraya yazalım isterseniz bunu oyun içinden lobiyi kuran kişi tarafından seçilebilir harita olarakta ayarlayabilirsiniz
+
+<img width="501" height="247" alt="image" src="https://github.com/user-attachments/assets/36a9add1-d9c0-4863-a36b-d858f58bd3af" />
