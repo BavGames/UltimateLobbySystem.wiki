@@ -24,3 +24,13 @@ Create a **Plugins** folder in your project directory if one doesn't exist.
 <img width="620" height="380" alt="image" src="https://github.com/user-attachments/assets/6ef7805c-f0d0-42bf-b977-24cb18b54668" />
 
 Extract and place both downloaded plugin folders into the newly created **Plugins** folder.
+
+<img width="620" height="246" alt="image" src="https://github.com/user-attachments/assets/7585bd44-e499-4368-b01a-62fd7bdd2f72" />
+
+## Verify Plugin Installation
+Open your project and navigate to **Edit > Plugins** to confirm the plugins are successfully installed and enabled.
+
+<img width="620" height="225" alt="image" src="https://github.com/user-attachments/assets/bfefe3fa-dfd2-47c0-9eda-538e6db31241" />
+
+## NOTE:
+Steam must be running on your computer for the integration to work. The App ID 480 is Valve's test application - replace it with your own App ID for production.
