@@ -32,6 +32,16 @@ Eğer Lobby Map diye bir haritanız varsa açın yoksa bir tane oluşturun sonra
 
 <img width="700" height="325" alt="image" src="https://github.com/user-attachments/assets/681549c6-6dda-4ea1-a678-ac1d687ebeff" />
 
+Şimdi lobi haritasınızı açın World Settings `BP_LobbyGameMode` seçin
 
+<img width="700" height="324" alt="image" src="https://github.com/user-attachments/assets/5f6ded06-1c77-43f3-96af-e5023296f07b" />
+
+Lobi haritanıza `BP_LobbyPoint` actörlerini ekleyin istediğiniz kadar ekleyebilirsiniz burda limit yok
+
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/97a744a3-77fe-4948-b4b1-8b1c9752e3fd" />
+
+Şİmdi bir tane `BP_LobbyPoint` actörünü seçip detaylar panelinden Is Primary Slot seçeneğini işaretleyin bu lobiyi kuran kişinin bağlanacağı pot olacaktır
+
+<img width="700" height="355" alt="image" src="https://github.com/user-attachments/assets/fa7bf42c-3a3f-4c2b-86a6-188c2c0864fd" />
 
 
