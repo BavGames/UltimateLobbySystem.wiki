@@ -24,6 +24,13 @@ Proje settings Maps & Modes bölümünden oyun ve editör açılışı için Man
 
 <img width="700" height="345" alt="image" src="https://github.com/user-attachments/assets/27f4e7d3-daf8-4484-a3b3-7f6f5c5810b9" />
 
+## Installation – LobbyMap
+
+Eğer Lobby Map diye bir haritanız varsa açın yoksa bir tane oluşturun sonra `BP_MainPlayerController` blueprint klasını açın 
+
+**Class Defaults -> Current Lobby Level Name** : Buraya lobi haritanızın ismini verin
+
+<img width="700" height="325" alt="image" src="https://github.com/user-attachments/assets/681549c6-6dda-4ea1-a678-ac1d687ebeff" />
 
 
 
