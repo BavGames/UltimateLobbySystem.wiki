@@ -29,6 +29,6 @@ LoadCustomization fonksionunu ekledikten sonra **Customization Data** değişken
 
 <img width="735" height="275" alt="image" src="https://github.com/user-attachments/assets/f1ad0bcd-c893-42d5-b6b1-61587126303f" />
 
-Şimdi begin playde LoadCustomization fonksiyonunu bağlayalım
+Şimdi begin playde `LoadCustomization` fonksiyonunu bağlayalım
 
 <img width="735" height="217" alt="image" src="https://github.com/user-attachments/assets/2d699f42-4be9-4e60-988a-3c24a3caa8e4" />
