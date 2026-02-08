@@ -1,6 +1,6 @@
 ## Setup
 
-I would like to provide a detailed installation guide, but the truth is: everything is already prepared inside the [UltimateLobbySystem](https://github.com/BavGames/UltimateLobbySystem).
+I would like to provide a detailed Setup guide, but the truth is: everything is already prepared inside the [UltimateLobbySystem](https://github.com/BavGames/UltimateLobbySystem).
 In most cases, you only need to select and configure the required assets.
 
 The remaining setup depends entirely on your own UI and design workflow. Since the system is **modular** and all visual logic is fully exposed through **Blueprints**, you can build any type of lobby design you want.
@@ -9,7 +9,7 @@ However, in this documentation, we will explain the setup used in the example pr
 
 ---
 
-## Installation – Main Menu (Optional)
+## Setup – Main Menu (Optional)
 
 If you already have a Main Menu map, open it. Otherwise, create a new one.
 
