@@ -1,7 +1,11 @@
 ## Setup
 
-I would like to provide a detailed Setup guide, but the truth is: everything is already prepared inside the [UltimateLobbySystem](https://github.com/BavGames/UltimateLobbySystem).
-In most cases, you only need to select and configure the required assets.
+> **Ultimate Lobby System** is designed to work out of the box with minimal setup.
+> Most required systems and core functionality are already included inside the plugin/project, so getting started is quick and straightforward.
+>
+> To use the system correctly, you mainly need to **enable the plugin**, **configure a few required assets/settings**, and optionally adjust the lobby configuration to match your project needs.
+>
+> This page provides a step-by-step guide to help you set up and use the Ultimate Lobby System in your own Unreal Engine project.
 
 The remaining setup depends entirely on your own UI and design workflow. Since the system is **modular** and all visual logic is fully exposed through **Blueprints**, you can build any type of lobby design you want.
 
