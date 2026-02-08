@@ -36,7 +36,7 @@ In **Project Settings → Maps & Modes**, set your Main Menu map as the default 
 
 ---
 
-## Installation – Lobby Map
+## Setup – Lobby Map
 
 If you already have a Lobby Map, open it. Otherwise, create a new one.
 
