@@ -1,4 +1,4 @@
-## Installation – About
+## Setup
 
 I would like to provide a detailed installation guide, but the truth is: everything is already prepared inside the [UltimateLobbySystem](https://github.com/BavGames/UltimateLobbySystem).
 In most cases, you only need to select and configure the required assets.
